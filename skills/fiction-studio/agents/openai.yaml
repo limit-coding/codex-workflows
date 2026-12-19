@@ -1,0 +1,4 @@
+interface:
+  display_name: "科幻小说工作室"
+  short_description: "从主旨和几个必写场景出发，试写多种叙事声音，交付可修改的完整小说初稿"
+  default_prompt: "用 $fiction-studio 根据我的主旨和关键情节探索不同写法，自选一种写成有结尾、可编辑的小说初稿。"
